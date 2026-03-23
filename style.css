@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nabigation-bar{
+    width: 1440px;
+    background-color: antiquewhite;
+}
+.lesson-insight{
+    width: 1440px;
+    margin: auto;
+    background-color: red;
+    padding: 96px 105px;
+}
+.custom-px-120{
+    padding: 10px 50px !important;
+}
+.carousel-inner img {
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+.img-width img{
+    width: 80px;
+}
+.all-card-img img{
+    width: 65px;
+    height: 65px;
+}
+.main-wrapper{
+    width: 1440px;
+    height: auto;
+    padding: 10px 105px;
+}
+ @media(min-width:0px) and (max-width:576px){
+    .custom-px-120{
+        padding: 10px 10px !important;
+    }
+    .nabigation-bar{
+        width: 100%;
+    }
+    .lesson-insight{
+        width: 100%;
+        padding: 0;
+    }
+    .img-width img{
+        width: 60px;
+    }
+    .main-wrapper{
+        width: 100%;
+        padding: 10px 10px;
+    }
+} 
+
+
+  
+
